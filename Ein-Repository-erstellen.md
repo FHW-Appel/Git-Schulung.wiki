@@ -5,11 +5,11 @@ Der erste Schritt ist die Erstellung eines gewöhnlichen Ordners. Es spielt kein
 
 Als nächstes wird der Ordner geöffnet und mit einem Rechtsklick öffnet sich das Kontextmenü. In diesem _Open Git GUI here_ auswählen:
 
-![Open Git GUI here](images/RepositoryErstellen/GitGUI.png)
+![Open Git GUI here](./images/RepositoryErstellen/GitGUI.png)
 
 Es erscheint das folgende Fenster:
 
-![Git GUI](images/RepositoryErstellen/GitGUI2.png)
+![Git GUI](./images/RepositoryErstellen/GitGUI2.png)
 
 Dort auf _Create New Repository_ klicken. Es öffnet sich ein Fenster in dem der Pfad zum Ordner angegeben werden soll. Den Ordner auswählen und anschließend mit _Create_ bestätigen.
 
