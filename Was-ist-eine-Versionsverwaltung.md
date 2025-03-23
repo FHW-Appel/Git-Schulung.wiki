@@ -20,6 +20,55 @@ Andere versehen die Dokumente mit einem Datum:
 
 Jeder, der schon einmal unterschiedliche Versionen von Dokumenten zusammenführen musste, verbindet diese Erfahrung mit wenig positiven Gefühlen. Der Ärger, der beim Zusammenfügen unterschiedlicher Dokumentversionen entsteht, ist bei Entwicklungsprojekten noch um ein Vielfaches größer.
 
-Da stellt sich die Frage, ob es nicht eine Möglichkeit gibt, die Versionsverwaltung von Dokumenten bzw. Entwicklungsprojekten zu vereinfachen. Glücklicherweise existieren schon seit vielen Jahrzehnten verschiedene Programme, die einem die Arbeit der Versionsverwaltung abnehmen und bei der Zusammenführung unterschiedlicher Versionen unterstützen. Diese Programme nennt man Versionsverwaltungssoftware.
+Da stellt sich die Frage, ob es nicht eine Möglichkeit gibt, die Versionsverwaltung von Dokumenten bzw. Entwicklungsprojekten zu vereinfachen. Glücklicherweise existieren schon seit vielen Jahrzehnten verschiedene Programme, die einem die Arbeit der Versionsverwaltung abnehmen und bei der Zusammenführung unterschiedlicher Versionen unterstützen. Diese Programme nennt man Versionsverwaltungssysteme.
 
-# Wie funktioniert eine Versionsverwaltungssoftware
+# Wie funktioniert ein Versionsverwaltungssystem
+
+Zuerst stellt sich die Frage, was ein Versionsverwaltungssystem leisten sollte. Wir fangen mal damit an, dass wir aufschreiben, was wir von einem Versionsverwaltungssystem erwarten würden:
+1. Verschiedene Versionen einer Datei bzw. eines Verzeichnisses eindeutig unterscheiden können.
+2. Genaue Zeitpunkte von Änderungen festhalten.
+3. Aufzeichnen wer welche Änderungen vorgenommen hat.
+4. Jede Version aufrufen und wieder herstellen können.
+5. Versionen einer Datei bzw. eines Verzeichnisses vergleichen können.
+6. Arbeiten mit unterschiedliche Versionssträngen:
+   - Unterschiedliche Versionsstränge zeitgleich betreiben bzw. die Möglichkeit schaffen, dass mehrere Personen gleichzeitig an einer Datei bzw. einem Verzeichnis arbeiten.
+   - Von einer bestimmten Version einen neuen Strang ableiten.
+   - Zwei Versionsstränge miteinander verbinden.
+
+Jetzt könnte man meinen, dass dies doch eine recht anspruchsvolle Anforderungsliste ist und man mit einen Teil dieser Anforderungen schon zufrieden wäre. Tatsächlich ist es so, dass aktuelle Versionsverwaltungssysteme all diese Anforderungen erfüllen und darüber hinaus noch viele weitere praktische Funktionalitäten bereit stellen.
+
+Die ersten Versionsverwaltungssysteme konnten lediglich auf einer geraden Zeitachse verschiedene Verzeichniszustände abbilden.
+
+```mermaid
+gitGraph
+   commit id: "Initiale Version"
+   commit id: "Fehler behoben"
+   commit id: "Fnale Version"
+```
+Später kam dann noch die Möglichkeit hinzu, dass verschiedene Versionsstränge parallel bearbeitet werden können: 
+
+```mermaid
+gitGraph
+  commit id: "Initiale Version"
+  commit id: "Kollegin gegeben"
+  branch Kollegin
+  commit id: "Korrektur Stil"
+  commit id: "wesentliche Änderung"
+  checkout main
+  commit id: "Strukturänderung"
+```
+Ein wesentlicher Teil eines Versionsverwaltungssystem ist die Möglichkeit verschiedene Zustände zu vergleichen und miteinander in Einklang zu bringen:
+
+```mermaid
+gitGraph
+  commit id: "Initiale Version"
+  commit id: "Kollegin gegeben"
+  branch Kollegin
+  commit id: "Korrektur Stil"
+  commit id: "wesentliche Änderung"
+  checkout main
+  commit id: "Strukturänderung"
+  merge Kollegin id: "Zusammenfügen"
+  checkout main
+  commit id: "Finalisierung"
+```
