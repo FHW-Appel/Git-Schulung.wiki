@@ -24,8 +24,6 @@ Da stellt sich die Frage, ob es nicht eine Möglichkeit gibt, die Versionsverwal
 
 # Wie funktioniert ein Versionsverwaltungssystem
 
-# Wie funktioniert ein Versionsverwaltungssystem
-
 Zuerst stellt sich die Frage, was ein Versionsverwaltungssystem leisten sollte. Beginnen wir damit, die Erwartungen an ein solches System zusammenzufassen:
 
 1. Verschiedene Versionen einer Datei bzw. eines Verzeichnisses eindeutig unterscheiden können.
