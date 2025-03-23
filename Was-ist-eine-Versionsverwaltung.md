@@ -24,28 +24,31 @@ Da stellt sich die Frage, ob es nicht eine Möglichkeit gibt, die Versionsverwal
 
 # Wie funktioniert ein Versionsverwaltungssystem
 
-Zuerst stellt sich die Frage, was ein Versionsverwaltungssystem leisten sollte. Wir fangen mal damit an, dass wir aufschreiben, was wir von einem Versionsverwaltungssystem erwarten würden:
+# Wie funktioniert ein Versionsverwaltungssystem
+
+Zuerst stellt sich die Frage, was ein Versionsverwaltungssystem leisten sollte. Beginnen wir damit, die Erwartungen an ein solches System zusammenzufassen:
+
 1. Verschiedene Versionen einer Datei bzw. eines Verzeichnisses eindeutig unterscheiden können.
 2. Genaue Zeitpunkte von Änderungen festhalten.
-3. Aufzeichnen wer welche Änderungen vorgenommen hat.
-4. Jede Version aufrufen und wieder herstellen können.
+3. Aufzeichnen, wer welche Änderungen vorgenommen hat.
+4. Jede Version aufrufen und wiederherstellen können.
 5. Versionen einer Datei bzw. eines Verzeichnisses vergleichen können.
-6. Arbeiten mit unterschiedliche Versionssträngen:
+6. Arbeiten mit unterschiedlichen Versionssträngen:
    - Unterschiedliche Versionsstränge zeitgleich betreiben bzw. die Möglichkeit schaffen, dass mehrere Personen gleichzeitig an einer Datei bzw. einem Verzeichnis arbeiten.
    - Von einer bestimmten Version einen neuen Strang ableiten.
    - Zwei Versionsstränge miteinander verbinden.
 
-Jetzt könnte man meinen, dass dies doch eine recht anspruchsvolle Anforderungsliste ist und man mit einen Teil dieser Anforderungen schon zufrieden wäre. Tatsächlich ist es so, dass aktuelle Versionsverwaltungssysteme all diese Anforderungen erfüllen und darüber hinaus noch viele weitere praktische Funktionalitäten bereit stellen.
+Man könnte meinen, dass dies eine recht anspruchsvolle Anforderungsliste ist und man mit einem Teil dieser Anforderungen schon zufrieden wäre. Tatsächlich ist es jedoch so, dass aktuelle Versionsverwaltungssysteme all diese Anforderungen erfüllen und darüber hinaus noch viele weitere praktische Funktionalitäten bereitstellen.
 
-Die ersten Versionsverwaltungssysteme konnten lediglich auf einer geraden Zeitachse verschiedene Verzeichniszustände abbilden.
+Die ersten Versionsverwaltungssysteme konnten lediglich auf einer geraden Zeitachse verschiedene Verzeichniszustände abbilden:
 
 ```mermaid
 gitGraph
    commit id: "Initiale Version"
    commit id: "Fehler behoben"
-   commit id: "Fnale Version"
+   commit id: "Finale Version"
 ```
-Später kam dann noch die Möglichkeit hinzu, dass verschiedene Versionsstränge parallel bearbeitet werden können: 
+Später kam die Möglichkeit hinzu, verschiedene Versionsstränge parallel zu bearbeiten:
 
 ```mermaid
 gitGraph
@@ -53,11 +56,11 @@ gitGraph
   commit id: "Kollegin gegeben"
   branch Kollegin
   commit id: "Korrektur Stil"
-  commit id: "wesentliche Änderung"
+  commit id: "Wesentliche Änderung"
   checkout main
   commit id: "Strukturänderung"
 ```
-Ein wesentlicher Teil eines Versionsverwaltungssystem ist die Möglichkeit verschiedene Zustände zu vergleichen und miteinander in Einklang zu bringen:
+Ein wesentlicher Bestandteil eines Versionsverwaltungssystems ist die Möglichkeit, verschiedene Zustände zu vergleichen und miteinander in Einklang zu bringen:
 
 ```mermaid
 gitGraph
@@ -65,7 +68,7 @@ gitGraph
   commit id: "Kollegin gegeben"
   branch Kollegin
   commit id: "Korrektur Stil"
-  commit id: "wesentliche Änderung"
+  commit id: "Wesentliche Änderung"
   checkout main
   commit id: "Strukturänderung"
   merge Kollegin id: "Zusammenfügen"
