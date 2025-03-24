@@ -9,7 +9,7 @@ Als nächstes wird der Ordner geöffnet und mit einem Rechtsklick öffnet sich d
 
 Es erscheint das folgende Fenster:
 
-![Git GUI](./images/RepositoryErstellen/GitGUI2.png)
+![Git GUI](./images/RepositoryErstellen/gitGUI2.png)
 
 Dort auf _Create New Repository_ klicken. Es öffnet sich ein Fenster in dem der Pfad zum Ordner angegeben werden soll. Den Ordner auswählen und anschließend mit _Create_ bestätigen.
 
