@@ -36,29 +36,29 @@ Der erste Schritt ist wieder die Erstellung eines neuen leeren Ordners. Als näc
 ![Open Git Bash here](./images/RepositoryErstellen/GitBash.png)
 
 Um den aktuellen Status des Ordners zu erfahren wird der folgende Befehl in die Konsole eingegeben:
-```
+```shell
 git status
 ```
-Das Konsolenfenster gibt die folgende Nachricht zurück:
-```
-fatal: not a git repository (or any of the parent directories): .git
-```
+   Das Konsolenfenster gibt die folgende Nachricht zurück:
+   ```shell 
+   fatal: not a git repository (or any of the parent directories): .git
+   ```
 Ein Repository wird durch den folgenden Befehl erzeugt:
-```
+```shell 
 git init
 ```
 Wenn das erzeugen des Repositories erfolgreich war, wird die folgende Rückmeldung gegeben:
-```
+```shell 
 Initialized empty Git repository in C:/Users/appel/Desktop/TolleApp/.git/
 ```
 Hier wird auch direkt angezeigt, dass das Verzeichnis 📁.git erzeugt wurde.
 
 Wird jetzt der Status mit
-```
+```shell 
 git status
 ```
 abgefragt, dann erfolgt folgende Rückmeldung:
-```
+```shell 
 On branch master
 
 No commits yet
