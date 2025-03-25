@@ -37,7 +37,7 @@ Der erste Schritt ist wieder die Erstellung eines neuen leeren Ordners. Als näc
 
 Um den aktuellen Status des Ordners zu erfahren wird der folgende Befehl in die Konsole eingegeben:
 ```shell
-git status
+$ git status
 ```
    Das Konsolenfenster gibt die folgende Nachricht zurück:
    ```shell 
