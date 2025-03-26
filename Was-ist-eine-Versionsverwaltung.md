@@ -2,7 +2,7 @@
 
 ![QR-Code](images/QR/Was-ist-eine-Versionsverwaltung.png)
 
-Wer kennt das nicht. Mann arbeitet an einem Dokument und irgendwann kommt der Zeitpunkt zu dem das Dokument per Mail an einen Kollegen versendet wird und Kommentare angefordert werden. Man möchte nicht tatenlos Kaffee trinken, während man auf die Rückmeldung eines Kollegen wartet, sondern schon einmal weiter an dem Dokument arbeiten. Nach einer Weile treffen die Kommentare des Kollegen ein. Kleine Änderungen wurden bereits von ihm eingearbeitet. Doch was nun? Plötzlich existieren drei Versionen desselben Dokuments: Eine Version, die dem Kollegen geschickt wurde, eine Version, die man vom Kollegen zurückerhalten hat, und eine Version, an der man selbst aktuell arbeitet. Jetzt kommt der Moment, in dem man beginnt, den Dokumenten Versionsnummern zu vergeben:
+Wer kennt das nicht. Man arbeitet an einem Dokument und irgendwann kommt der Zeitpunkt zu dem das Dokument per Mail an einen Kollegen versendet wird und Kommentare angefordert werden. Man möchte nicht tatenlos Kaffee trinken, während man auf die Rückmeldung eines Kollegen wartet, sondern schon einmal weiter an dem Dokument arbeiten. Nach einer Weile treffen die Kommentare des Kollegen ein. Kleine Änderungen wurden bereits von ihm eingearbeitet. Doch was nun? Plötzlich existieren drei Versionen desselben Dokuments: Eine Version, die dem Kollegen geschickt wurde, eine Version, die man vom Kollegen zurückerhalten hat, und eine Version, an der man selbst aktuell arbeitet. Jetzt kommt der Moment, in dem man beginnt, den Dokumenten Versionsnummern zu vergeben:
 
 - 📃Bericht_v1.doc
 - 📃Bericht_v2.doc
