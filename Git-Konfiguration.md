@@ -12,7 +12,7 @@ Natürlich kann für den Namen ein Nickname angegeben werden. Es sollten aber si
 
 Die eigentliche Identifikation der Personen erfolgt über die eingetragene Mailadresse. Soll später noch über GitHub mit anderen Kolleginnen und Kollegen zusammen gearbeitet werden, dann sollte immer die selbe Mailadresse eingetragen werden, die auch bei GitHub verwendet wird. 
 
-> [!TIP]TIPP
+> [!TIP] TIPP
 > In einigen Unternehmen, Organisatoren oder Hochschulen liegt eine Organisationsweite Lizenz für GitHub vor. Mit dieser können weiter Funktionalitäten von GitHub genutzt werden, die nicht in der freien Lizenz enthalten sind. Daher kann es nützlich sein, sich bei GitHub mit der 
 Firmenmailadresse anzumelden. Daher sollte sinniger Weise schon das lokale Repository mit der Firmenmailadresse konfiguriert werden.
 
