@@ -1,3 +1,9 @@
+[Vorheriges Kapitel: Welche Software wird benötigt?](./Welche-Software-wird-benoetigt)
+
+[Wiki Home](./Home)
+
+![QR-Code](images/QR/Ein-Repository-erstellen.png)
+
 Genug dem langen vorgeplänkel es geht los. Beziehungsweise zuerst entledigen wir uns der lästigen Umschreibung _versionsverwalteter Ordner_, was in der Informatik als Repository bezeichnet wird. Wir beginnen mit der Git GUI und zeigen anschließend, wie ein Repository aus der Git Kommandozeile erstellt werden kann und was da genau im Hintergrund passiert.
 
 # Repository mit Git GUI erstellen
@@ -70,4 +76,6 @@ Es öffnet sich ein Fenster in dem Nachgefragt wird, ob das Repository als "bare
 
 Ein weiteres Fenster öffnet sich, in dem uns bestätigt wird, dass das Repository erstellt wurde.
 
+[Nächstes Kapitel: Git Konfiguration](./Git-Konfiguration)
 
+[Wiki Home](./Home)

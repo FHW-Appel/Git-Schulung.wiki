@@ -1,4 +1,4 @@
-[Vorheriges Kapitel: TBD](./Was-ist-eine-Versionsverwaltung?)
+[Vorheriges Kapitel: Was ist eine Versionsverwaltung?](./Was-ist-eine-Versionsverwaltung)
 
 [Wiki Home](./Home)
 
@@ -28,6 +28,6 @@ Visual Studio Code, auch bekannt als [VS Code](https://code.visualstudio.com/), 
 # TortoiseGit
 Zum Schluss noch eine Empfehlung für die komfortable Bedienung von Git auf dem lokalen Rechner: [TortoiseGit](https://tortoisegit.org/) ist ebenfalls ein Open-Source-Projekt. Dieses Programm ermöglicht die Bedienung über das Kontextmenü und unterstützt bei der Visualisierung von versionsverwalteten Ordnern.
 
-[Nächstes Kapitel: TBD](./Home)
+[Nächstes Kapitel: Ein Repository erstellen](./Ein-Repository-erstellen)
 
 [Wiki Home](./Home)

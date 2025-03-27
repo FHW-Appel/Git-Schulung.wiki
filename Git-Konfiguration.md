@@ -1,3 +1,9 @@
+[Vorheriges Kapitel: Ein Repository erstellen](./Ein-Repository-erstellen)
+
+[Wiki Home](./Home)
+
+![QR-Code](images/QR/Git-Konfiguration.png)
+
 Eines der wesentlichen Funktionen eines Versionsverwaltungssystems ist die Fähigkeit nachzuvollziehen wer wann welche Änderung vorgenommen hat. Damit dies möglich ist, ist es erforderlich, dass Git diese Daten zur Verfügung gestellt werden. Hierzu sind zwei Angaben nötig.
 1. Der Name des Nutzers
 2. Die Mailadresse des Nutzers
@@ -38,3 +44,7 @@ mustermann@musterfirma.de
 Mit den Zusatz `--global` wird der Name und die Mailadresse global für alle Repositories gesetzt die der Nutzer des Rechners zukünftig anlegt. Möchte man für ein bestimmtes Repository einen anderen Name und Mailadresse eintragen, dann kann dies statt mit dem Zusatz  `--global` mit dem Zusatz `--local` erreicht werden.
 
 # Git Konfiguration mit TortoiseGit
+
+[Nächstes Kapitel: TBC](./Home)
+
+[Wiki Home](./Home)

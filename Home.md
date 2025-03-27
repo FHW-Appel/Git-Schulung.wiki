@@ -3,3 +3,5 @@ Willkommen im Wiki zur Git-Schulung! In diesem Wiki entsteht eine Schritt-für-S
 ## Inhaltsverzeichnis
 - [Was ist eine Versionsverwaltung?](./Was-ist-eine-Versionsverwaltung)
 - [Welche Software wird benötigt?](./Welche-Software-wird-benoetigt)
+- [Ein Repository erstellen](./Ein-Repository-erstellen)
+- [Git Konfiguration](./Git-Konfiguration)
