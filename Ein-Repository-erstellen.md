@@ -61,11 +61,13 @@ No commits yet
 
 nothing to commit (create/copy files and use "git add" to track)
 ```
- 
+# Repository mit TortoiseGit erstellen
+Am einfachsten ist die Erstellung mit TortoiseGit. Hierzu zuerst wieder einen leeren Ordner erstellen und mit einem Rechtsklick das Kontextmenü öffnen.In diesem _Git Create repository here..._ auswählen:
+
+![Git Create repository here...](./images/RepositoryErstellen/TortoiseGit.png)
+
+Es öffnet sich ein Fenster in dem Nachgefragt wird, ob das Repository als "bare repo" angelegt werden soll. Es soll kein bare Repository erstellt werden, daher wird die Checkbox **nicht** angeklickt sondern einfach mit _OK_ bestätigt.
+
+Ein weiteres Fenster öffnet sich, in dem uns bestätigt wird, dass das Repository erstellt wurde.
 
 
-
-
-
-
-# Git Konfiguration
