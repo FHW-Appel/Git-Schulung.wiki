@@ -6,7 +6,7 @@
 
 Genug dem langen vorgeplänkel es geht los. Beziehungsweise zuerst entledigen wir uns der lästigen Umschreibung _versionsverwalteter Ordner_, was in der Informatik als Repository bezeichnet wird. Wir beginnen mit der Git GUI und zeigen anschließend, wie ein Repository aus der Git Kommandozeile erstellt werden kann und was da genau im Hintergrund passiert.
 
-# Repository mit Git GUI erstellen
+# mit Git GUI
 Der erste Schritt ist die Erstellung eines gewöhnlichen Ordners. Es spielt keine Rolle, wo sich der Ordner befindet, da jedes Verzeichnis in ein Repository umgewandelt werden kann. Alle Unterordner sind dann Teil dieses Repositories.
 
 Als nächstes wird der Ordner geöffnet und mit einem Rechtsklick öffnet sich das Kontextmenü. In diesem _Open Git GUI here_ auswählen (Eventuell muss zuerst _Weitere Optionen Anzeigen_ angeklickt werden):
@@ -32,7 +32,7 @@ Damit der Ordner sichtbar wird, muss unter Windows eingestellt werden, dass vers
 
 In diesem Ordner werden alle Änderungen, die im Repository geschehen, nachvollzogen. Es ist nicht nötig, irgendetwas in diesem Ordner nachzuschauen. Dafür stehen uns die entsprechenden Tools zur Verfügung.
 
-# Repository in der Git Bash erstellen
+# in der Git Bash
 Das Arbeiten mit einer Konsole ist eine beinahe religiöse Entscheidung. Für viele ist es der Moment, an dem die weitere Arbeit verweigert wird. Für andere ist es die einzig wahre Art und Weise, wie man mit einem Rechner interagieren sollte. Um uns von solchen religiösen Eifer unabhängig zu machen, bieten wir diese Interaktion immer neben der Möglichkeit mit der GUI an.
 
 Technisch macht es keinen Unterschied, da alle Programme und auch die Git eigene GUI im Hintergrund auf die Konsole zurückgreift. Die GUI visualisiert die Ergebnisse nur. Dennoch kann bei der Bedienung mit der Git Bash einiges über Git gelernt werden und damit ein tieferes Verständnis erlangt werden. Wer die Bedienung über die Konsole dennoch zuwider ist, der kann diese Teile der Schulung einfach überspringen. Eine Nutzung der Konsole ist nicht zwingend notwendig.
@@ -67,7 +67,7 @@ No commits yet
 
 nothing to commit (create/copy files and use "git add" to track)
 ```
-# Repository mit TortoiseGit erstellen
+# mit TortoiseGit
 Am einfachsten ist die Erstellung mit TortoiseGit. Hierzu zuerst wieder einen leeren Ordner erstellen und mit einem Rechtsklick das Kontextmenü öffnen.In diesem _Git Create repository here..._ auswählen:
 
 ![Git Create repository here...](./images/RepositoryErstellen/TortoiseGit.png)
