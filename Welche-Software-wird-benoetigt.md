@@ -2,8 +2,6 @@
 
 [Wiki Home](./Home)
 
-![QR-Code](images/QR/Welche-Software.png)
-
 Welche Software sollte ich nutzen? Was sind die Alternativen? Was ist die wirtschaftlich sinnvolle Lösung für mich? Oft steigt an dieser Stelle der Puls, und viele verlieren die Lust, sich weiter mit dem Thema zu beschäftigen. Doch keine Sorge: Mit Versionsverwaltungssystemen ist der Einstieg ganz einfach. Es wird nur eine einzige Software benötigt, um loszulegen. Diese ist ein Open-Source-Projekt, kostenlos und obendrein auch noch marktdominant.
 
 # Git
@@ -31,3 +29,5 @@ Zum Schluss noch eine Empfehlung für die komfortable Bedienung von Git auf dem 
 [Nächstes Kapitel: Ein Repository erstellen](./Ein-Repository-erstellen)
 
 [Wiki Home](./Home)
+
+![QR-Code](images/QR/Welche-Software.png)

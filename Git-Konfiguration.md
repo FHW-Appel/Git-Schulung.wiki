@@ -2,8 +2,6 @@
 
 [Wiki Home](./Home)
 
-![QR-Code](images/QR/Git-Konfiguration.png)
-
 Eines der wesentlichen Funktionen eines Versionsverwaltungssystems ist die Fähigkeit nachzuvollziehen wer wann welche Änderung vorgenommen hat. Damit dies möglich ist, ist es erforderlich, dass Git diese Daten zur Verfügung gestellt werden. Hierzu sind zwei Angaben nötig.
 1. Der Name des Nutzers
 2. Die Mailadresse des Nutzers
@@ -62,3 +60,5 @@ Es ist auch möglich, die Konfigurationseinstellungen von Git über TortoiseGit 
 [Nächstes Kapitel: TBC](./Home)
 
 [Wiki Home](./Home)
+
+![QR-Code](images/QR/Git-Konfiguration.png)
