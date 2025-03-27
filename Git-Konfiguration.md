@@ -17,6 +17,19 @@ Die eigentliche Identifikation der Personen erfolgt über die eingetragene Maila
 Firmenmailadresse anzumelden. Daher sollte sinniger Weise schon das lokale Repository mit der Firmenmailadresse konfiguriert werden.
 
 # Git GUI
+Über die Git GUI lässt sich die Konfiguration einfach einstellen. Hierzu einen Rechtsklick in eim Repository über das im Kontextmenü _Open Git GUI here_ tätigen: 
+
+![Open Git GUI here](./images/RepositoryErstellen/GitGUI.png)
+
+Anschließend über den Registerreiter _Edit_ die _Options..._ auswählen:
+
+![Options](./images/GitKonfigurieren/Options.png)
+
+Hier kann in der oberen Zeile der Nutzername als auch die Mailadresse eingestellt werden. 
+
+![Options2](./images/GitKonfigurieren/Options2.png)
+
+Diese Einstellung kann individuell für ein einzelnes Repository eingestellt werden, als auch Global für alle Repositories definiert werden.
 
 # Git Bash
 Mit dem Befehl `git config --global user.name "Max Mustermann"` wird der Name gesetzt:
@@ -44,6 +57,7 @@ mustermann@musterfirma.de
 Mit den Zusatz `--global` wird der Name und die Mailadresse global für alle Repositories gesetzt die der Nutzer des Rechners zukünftig anlegt. Möchte man für ein bestimmtes Repository einen anderen Name und Mailadresse eintragen, dann kann dies statt mit dem Zusatz  `--global` mit dem Zusatz `--local` erreicht werden.
 
 # TortoiseGit
+Es ist auch möglich, die Konfigurationseinstellungen von Git über TortoiseGit zu bearbeiten. Dieser Weg wird hier jedoch nicht beschrieben, da über TortoiseGit keine Vereinfachung der Eingabe vorliegt.
 
 [Nächstes Kapitel: TBC](./Home)
 
