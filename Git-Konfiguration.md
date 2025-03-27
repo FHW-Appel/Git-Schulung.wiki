@@ -16,9 +16,9 @@ Die eigentliche Identifikation der Personen erfolgt über die eingetragene Maila
 > In einigen Unternehmen, Organisatoren oder Hochschulen liegt eine Organisationsweite Lizenz für GitHub vor. Mit dieser können weiter Funktionalitäten von GitHub genutzt werden, die nicht in der freien Lizenz enthalten sind. Daher kann es nützlich sein, sich bei GitHub mit der 
 Firmenmailadresse anzumelden. Daher sollte sinniger Weise schon das lokale Repository mit der Firmenmailadresse konfiguriert werden.
 
-# mit Git GUI
+# Git GUI
 
-# mit Git Bash
+# Git Bash
 Mit dem Befehl `git config --global user.name "Max Mustermann"` wird der Name gesetzt:
 ```bash 
 $ git config --global user.name "Max Mustermann"
@@ -43,7 +43,7 @@ mustermann@musterfirma.de
 
 Mit den Zusatz `--global` wird der Name und die Mailadresse global für alle Repositories gesetzt die der Nutzer des Rechners zukünftig anlegt. Möchte man für ein bestimmtes Repository einen anderen Name und Mailadresse eintragen, dann kann dies statt mit dem Zusatz  `--global` mit dem Zusatz `--local` erreicht werden.
 
-# mit TortoiseGit
+# TortoiseGit
 
 [Nächstes Kapitel: TBC](./Home)
 
