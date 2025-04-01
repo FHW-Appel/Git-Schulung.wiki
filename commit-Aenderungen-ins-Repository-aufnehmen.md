@@ -45,7 +45,101 @@ Es wird auch angezeigt, was aus einer Datei gelöscht wurde, wie dies im dritten
 Im übrigen wurde im letzten _commit_ die Angabe über den Autor und das Datum der Datei entfernt, da dies, wenn ein Versionsverwaltungssystem verwendet wird, nicht nötig ist. Diese Informationen werden automatisch vom Versionsverwaltungssystem bereitgestellt.
 
 # Git Bash
+Mit einem Rechtsklick im Ordner öffnet sich das Kontextmenü. In Kontextmenü _Open Git Bash here_ auswählen:
 
+![Open Git Bash here](./images/RepositoryErstellen/GitBash.png)
+
+Um den aktuellen Status des Ordners zu erfahren wird der Befehl `git status` in die Konsole eingegeben:
+```bash
+$ git status
+
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        main.py
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+
+Die neue Datei 📃main.py wurde erkannt. Sie ist noch nicht teil des Repositories. Hierzu muss diese mit den `git status` Befehl gestaged werden.
+```bash
+$ git add main.py
+```
+Es erfolgt keine Rückmeldung. Mit den `git status` kann überprüft werden, ob die Datei erfolgreich aufgenommen wurde:
+```bash
+$ git status
+
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   main.py
+```
+Die Datei wurde erfolgreich auf die Bühne gebracht. Um den _commit_ durchzuführen wird der Befehl `git commit -m "Messagetext"` verwendet.
+```bash
+$ git commit -m "main.py hinzugefügt"
+
+[master (root-commit) 78eb8b5] main.py hinzugefügt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 main.py
+```
+Der _commit_ wurde erfolgreich ausgeführt. Wir jetzt wieder `git status` eingegeben, dann
+```bash
+$ git status
+
+On branch master
+nothing to commit, working tree clean
+```
+meldet git zurück, dass keine Änderungen vorhanden sind. Es wird der folgende Quellcode in die 📃main.py geschieben:
+```python
+# Autor: Max Mustermann
+# Date: 01.01.1970
+
+print("Hello World!")
+
+```
+Wird jetzt wieder der Status mit `git status` abgefragt, dann stellt git fest, dass sich der Inhalt der Datei main.py geändert hat:
+```bash
+$ git status
+
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   main.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+Mit `git status Dateiname.Endung` und einem anschließenden `git commit -m "Messagetext"` kann auch diese Änderung in das Repository übernommen werden:
+```bash
+$ git add main.py
+
+$ git commit -m "Hello World created"
+
+[master 07bb871] Hello World created
+ 1 file changed, 4 insertions(+)
+```
+Es wird der Quellcode ein weiteres mal geändert:
+```python
+print("Willkommen, dies ist eine TolleApp!")
+
+exit(0)
+
+```
+Mit `git status Dateiname.Endung` und einem anschließenden `git commit -m "Messagetext"` kann auch diese Änderung in das Repository übernommen werden:
+```bash
+$ git add main.py
+
+$ git commit -m "Autor entfernt und Programmende eingefügt"
+[master d0a2892] Autor entfernt und Programmende eingefügt
+ 1 file changed, 2 insertions(+), 3 deletions(-)
+```
+Im letzten _commit_ wurde die Angabe über den Autor und das Datum der Datei entfernt, da dies, wenn ein Versionsverwaltungssystem verwendet wird, nicht nötig ist. Diese Informationen werden automatisch vom Versionsverwaltungssystem bereitgestellt.
 # TortoiseGit
 
 # VS-Code
