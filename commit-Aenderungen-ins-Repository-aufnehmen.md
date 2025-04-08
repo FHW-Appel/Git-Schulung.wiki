@@ -141,5 +141,32 @@ $ git commit -m "Autor entfernt und Programmende eingefügt"
 ```
 Im letzten _commit_ wurde die Angabe über den Autor und das Datum der Datei entfernt, da dies, wenn ein Versionsverwaltungssystem verwendet wird, nicht nötig ist. Diese Informationen werden automatisch vom Versionsverwaltungssystem bereitgestellt.
 # TortoiseGit
+Mit einem Rechtsklick im Repository öffnet sich das Kontextmenü. In Kontextmenü _TortoiseGit_ anwählen
+
+![open Tortoise Commit Dialog](./images/commit/commitTor0.png)
+
+und anschließend _Commit --> "master"..._ auswählen:
+
+![open Tortoise Commit Dialog](./images/commit/commitTor.png)
+
+Es öffnet sich ein Dialog in dem oben eine Commit Message eingegeben werden kann. 
+
+![Commit in Tortoise](./images/commit/commitTorFenster.png)
+
+Die Angabe von Autor und aktuellem Datum kann optional per Checkbox hinzugefügt werden. Alle Änderungen, die mit diesem Commit eingecheckt werden sollen, müssen per Checkbox aktiviert werden. Im Konkreten Fall ist dies nur die 📃main.py Datei. Mit einem Click auf _Commit_ wird die Änderung übernommen.
+
+Es öffnet sich ein neues Fenster in dem eine Rückmeldung über den Commit ausgegeben wird:
+
+![Replay to Commit on Tortoise](./images/commit/commitTorMessage.png)
+
+Mit einem Click auf die Schaltfläche _Close_ kann dieses Fenster geschlossen werden. 
+
+Werden Inhaltliche Änderungen an einer Datei vorgenommen, dann können im Fenster für den Commit Dialog, 
+
+![Commit in Tortoise](./images/commit/commitTorFenster.png)
+
+mit einem Doppelklick auf die geänderte Datei, die Änderungen an der Datei angezeigt werden. Hierzu öffnet sich ein neues Fenster in dem die Änderungen angezeigt werden:
+
+![Diff of Commit on Tortoise](./images/commit/commitTordiff.png)
 
 # VS-Code
