@@ -140,6 +140,7 @@ $ git commit -m "Autor entfernt und Programmende eingefügt"
  1 file changed, 2 insertions(+), 3 deletions(-)
 ```
 Im letzten _commit_ wurde die Angabe über den Autor und das Datum der Datei entfernt, da dies, wenn ein Versionsverwaltungssystem verwendet wird, nicht nötig ist. Diese Informationen werden automatisch vom Versionsverwaltungssystem bereitgestellt.
+
 # TortoiseGit
 Mit einem Rechtsklick im Repository öffnet sich das Kontextmenü. In Kontextmenü _TortoiseGit_ anwählen
 
@@ -170,3 +171,26 @@ mit einem Doppelklick auf die geänderte Datei, die Änderungen an der Datei ang
 ![Diff of Commit on Tortoise](./images/commit/commitTordiff.png)
 
 # VS-Code
+Visual Studio Code starten und über den Reiter _File_ auf die Auswahl _Open Folder..._ klicken. Es öffnet sich ein Dialog in dem ein belieber Ordner ausgewählt werden kann. Zum Ordner, der das Repository beinhaltet navigieren und mit einen Klick auf die Schaltfläche _Ordner Auswählen_ das Repository öffnen.
+
+In VS-Code kann in der oberen linken Ecke durch anklicken des Blattes mit dem Pluszeichen eine neue Datei angelegt werden. In der folgenden Abbildung orange umrandet:
+
+![VS neues File erstellen](./images/commit/VSnewfile.png)
+
+Anschließend erscheint eine umrandene 1 am liken Rand über dem Symbol für die Versionsverwaltung:
+
+![Änderung am Source Control](./images/commit/VSchange.png)
+
+Mit einen Klick auf das Symbol öffnet sich der Dialog für die Versionsverwaltung:
+
+![Dialog Versionsverwaltung](./images/commit/VSreproDialog.png)
+
+Mit einem Klick auf das Pluszeichen neben der neu hinzugefügten Datei wird diese Datei für den Commit gestaged, dass heißt diese Datei und alle Änderungen, die an der Datei vorgenommen werden, werden im folgenden Commit mit übernommen.
+
+Im Message Fenster kann eine Commit-Message eingetragen werden. Der Text der hier eingetragen werden kann, sollte die vorgenommenen Änderung beschreiben.
+
+Mit einen Klick auf _Commit_ wird der Commit durchgeführt und die Änderung wird in das Repository übernommen.
+
+Werden inhaltliche Änderungen vorgenommen, dann können sich diese durch einen Klick auf das gelbliche M angezeigt werden. Es öffnet sich eine Datei in der alle hizugefügten Zeilen grün umrandet sind und mit einen Pluszeichen am Anfang der Zeile gekennzeichnet sind und alle entfernten Zeilen werden rot umrandet und mit einen Minuszeichen gekennzeichnet:
+
+![Änderungen anzeigen](./images/commit/VSchanges.png)
