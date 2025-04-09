@@ -14,6 +14,13 @@ Die eigentliche Identifikation der Personen erfolgt über die eingetragene Maila
 > In einigen Unternehmen, Organisatoren oder Hochschulen liegt eine Organisationsweite Lizenz für GitHub vor. Mit dieser können weiter Funktionalitäten von GitHub genutzt werden, die nicht in der freien Lizenz enthalten sind. Daher kann es nützlich sein, sich bei GitHub mit der 
 Firmenmailadresse anzumelden. Daher sollte sinniger Weise schon das lokale Repository mit der Firmenmailadresse konfiguriert werden.
 
+Für Git Bash und die jeweiligen GUIs die mit Git interagieren, wird im Folgenden die Forgehensweise beschrieben, mit der Git konfiguriert werden kann:
+- [Git GUI](#git-gui)
+- [Git Bash](#git-bash)
+- [TortoiseGit](#tortoisegit)
+
+
+
 # Git GUI
 Über die Git GUI lässt sich die Konfiguration einfach einstellen. Hierzu einen Rechtsklick in eim Repository über das im Kontextmenü _Open Git GUI here_ tätigen: 
 

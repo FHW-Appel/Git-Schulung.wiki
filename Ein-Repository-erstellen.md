@@ -4,6 +4,11 @@
 
 Genug dem langen vorgeplänkel es geht los. Beziehungsweise zuerst entledigen wir uns der lästigen Umschreibung _versionsverwalteter Ordner_, was in der Informatik als Repository bezeichnet wird. Wir beginnen mit der Git GUI und zeigen anschließend, wie ein Repository aus der Git Kommandozeile erstellt werden kann und was da genau im Hintergrund passiert.
 
+Für Git Bash und die jeweiligen GUIs die mit Git interagieren, wird im Folgenden die Forgehensweise beschrieben, mit der ein Git Repository erstellt werden kann:
+- [Git GUI](#git-gui)
+- [Git Bash](#git-bash)
+- [TortoiseGit](#tortoisegit)
+
 # Git GUI
 Der erste Schritt ist die Erstellung eines gewöhnlichen Ordners. Es spielt keine Rolle, wo sich der Ordner befindet, da jedes Verzeichnis in ein Repository umgewandelt werden kann. Alle Unterordner sind dann Teil dieses Repositories.
 
