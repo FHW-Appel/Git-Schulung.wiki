@@ -1,3 +1,7 @@
+[Vorheriges Kapitel: Git Konfiguration](./Git-Konfiguration)
+
+[Wiki Home](./Home)
+
 Wie kann mit dem erstellten Repository gearbeitet werden?
 
 Zu aller erst bleibt das Repository ein gewöhnlicher Ordner in der Daten wie Dokumente und Programme abgelegt werden können. Es können Unterordner erstellt werden und mit den Daten kann ganz gewöhnlich interagiert werden: Öffnen, ausführen, ändern, speicher. 
@@ -194,3 +198,11 @@ Mit einen Klick auf _Commit_ wird der Commit durchgeführt und die Änderung wir
 Werden inhaltliche Änderungen vorgenommen, dann können sich diese durch einen Klick auf das gelbliche M angezeigt werden. Es öffnet sich eine Datei in der alle hizugefügten Zeilen grün umrandet sind und mit einen Pluszeichen am Anfang der Zeile gekennzeichnet sind und alle entfernten Zeilen werden rot umrandet und mit einen Minuszeichen gekennzeichnet:
 
 ![Änderungen anzeigen](./images/commit/VSchanges.png)
+
+[Nächstes Kapitel: TBD](./Home)
+
+[Wiki Home](./Home)
+
+![QR-Code](images/QR/commit.png)
+
+

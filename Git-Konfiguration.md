@@ -57,7 +57,7 @@ Mit den Zusatz `--global` wird der Name und die Mailadresse global für alle Rep
 # TortoiseGit
 Es ist auch möglich, die Konfigurationseinstellungen von Git über TortoiseGit zu bearbeiten. Dieser Weg wird hier jedoch nicht beschrieben, da über TortoiseGit keine Vereinfachung der Eingabe vorliegt.
 
-[Nächstes Kapitel: TBC](./Home)
+[Nächstes Kapitel: commit - Änderungen ins Repository aufnehmen](./commit-Aenderungen-ins-Repository-aufnehmen)
 
 [Wiki Home](./Home)
 
