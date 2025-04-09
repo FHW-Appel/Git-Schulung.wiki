@@ -13,6 +13,12 @@ Damit eine Änderung in das Repository übernommen werden kann wird eine neue Da
 
 Es ist unerheblich, welche Datei in den Ordner abgelegt wird. Hier wird im folgenden an Beispielen mit Python Programmen gearbeitet.
 
+Für Git Bash und jede GUI die mit Git interagiert, wird im Folgenden die Forgehensweise beschrieben, mit der ein Commit erstellt werden kann:
+- [Git GUI](#git-gui)
+- [Git Bash](#git-bash)
+- [TortoiseGit](#tortoisegit)
+- [VS-Code](#vs-code)
+
 # Git GUI
 Mit einem Rechtsklick im Ordner öffnet sich das Kontextmenü. In Kontextmenü _Open Git GUI here_ auswählen:
 
