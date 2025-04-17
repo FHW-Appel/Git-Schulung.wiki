@@ -1,8 +1,6 @@
 [Wiki Home](./Home)
 
-
-
-Wer kennt das nicht. Man arbeitet an einem Dokument und irgendwann kommt der Zeitpunkt zu dem das Dokument per Mail an einen Kollegen versendet wird und Kommentare angefordert werden. Man möchte nicht tatenlos Kaffee trinken, während man auf die Rückmeldung eines Kollegen wartet, sondern schon einmal weiter an dem Dokument arbeiten. Nach einer Weile treffen die Kommentare des Kollegen ein. Kleine Änderungen wurden bereits von ihm eingearbeitet. Doch was nun? Plötzlich existieren drei Versionen desselben Dokuments: Eine Version, die dem Kollegen geschickt wurde, eine Version, die man vom Kollegen zurückerhalten hat, und eine Version, an der man selbst aktuell arbeitet. Jetzt kommt der Moment, in dem man beginnt, den Dokumenten Versionsnummern zu vergeben:
+Wer kennt das nicht? Man arbeitet an einem Dokument und irgendwann kommt der Zeitpunkt, an dem das Dokument per E-Mail an einen Kollegen verschickt wird und um Kommentare gebeten wird. Man möchte nicht untätig Kaffee trinken und auf die Rückmeldung des Kollegen warten, sondern weiter an dem Dokument arbeiten. Nach einiger Zeit treffen die Kommentare des Kollegen ein. Kleine Änderungen wurden von ihm bereits eingearbeitet. Doch was nun? Plötzlich gibt es drei Versionen desselben Dokuments: Eine Version, die man dem Kollegen geschickt hat, eine Version, die man vom Kollegen zurückbekommen hat, und eine Version, an der man selbst gerade arbeitet. Das ist der Moment, in dem man anfängt, die Dokumente mit Versionsnummern zu versehen:
 
 - 📃Bericht_v1.doc
 - 📃Bericht_v2.doc
